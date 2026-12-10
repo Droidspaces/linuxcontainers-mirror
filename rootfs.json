@@ -4,10 +4,10 @@
     "author": "linuxcontainers",
     "distro": "ALT Linux",
     "description": "Official LXC container image for ALT Linux Sisyphus",
-    "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/alt/Sisyphus/amd64/default/20261210_01%3A17/rootfs.tar.xz",
-    "sha256": "aadb0665d91ed43ba00fa2ce6d3fab44188e152962e5cfa966ff40d8f8ea9361",
-    "size_bytes": 245340376,
+    "architecture": "aarch64",
+    "download_url": "https://images.linuxcontainers.org/images/alt/Sisyphus/arm64/default/20261210_01%3A17/rootfs.tar.xz",
+    "sha256": "977c070086bb2c8c5e5cd917b89a328b1b989d1600a2e40600ffc612a850763f",
+    "size_bytes": 183499276,
     "build_date": "20261210"
   },
   {
@@ -15,10 +15,10 @@
     "author": "linuxcontainers",
     "distro": "ALT Linux",
     "description": "Official LXC container image for ALT Linux Sisyphus",
-    "architecture": "aarch64",
-    "download_url": "https://images.linuxcontainers.org/images/alt/Sisyphus/arm64/default/20261210_01%3A17/rootfs.tar.xz",
-    "sha256": "977c070086bb2c8c5e5cd917b89a328b1b989d1600a2e40600ffc612a850763f",
-    "size_bytes": 183499276,
+    "architecture": "x86_64",
+    "download_url": "https://images.linuxcontainers.org/images/alt/Sisyphus/amd64/default/20261210_01%3A17/rootfs.tar.xz",
+    "sha256": "aadb0665d91ed43ba00fa2ce6d3fab44188e152962e5cfa966ff40d8f8ea9361",
+    "size_bytes": 245340376,
     "build_date": "20261210"
   },
   {
@@ -114,10 +114,10 @@
     "author": "linuxcontainers",
     "distro": "Alpine Linux",
     "description": "Official LXC container image for Alpine Linux 3.21",
-    "architecture": "armhf",
-    "download_url": "https://images.linuxcontainers.org/images/alpine/3.21/armhf/default/20261109_13%3A00/rootfs.tar.xz",
-    "sha256": "b3c07d9bceefead745c8d094d45e4d40aacfbc4233ebfe224ddd6e09ec857e21",
-    "size_bytes": 2888856,
+    "architecture": "x86_64",
+    "download_url": "https://images.linuxcontainers.org/images/alpine/3.21/amd64/default/20261109_13%3A00/rootfs.tar.xz",
+    "sha256": "e7834a33ea49ab484559225ea2b2a67a403355184768ef2abd5dddc77e7a6e8e",
+    "size_bytes": 3270588,
     "build_date": "20261109"
   },
   {
@@ -136,10 +136,21 @@
     "author": "linuxcontainers",
     "distro": "Alpine Linux",
     "description": "Official LXC container image for Alpine Linux 3.21",
+    "architecture": "armhf",
+    "download_url": "https://images.linuxcontainers.org/images/alpine/3.21/armhf/default/20261109_13%3A00/rootfs.tar.xz",
+    "sha256": "b3c07d9bceefead745c8d094d45e4d40aacfbc4233ebfe224ddd6e09ec857e21",
+    "size_bytes": 2888856,
+    "build_date": "20261109"
+  },
+  {
+    "name": "Alpine Linux 3.21 (tinycloud)",
+    "author": "linuxcontainers",
+    "distro": "Alpine Linux",
+    "description": "Official LXC container image for Alpine Linux 3.21 (tinycloud)",
     "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/alpine/3.21/amd64/default/20261109_13%3A00/rootfs.tar.xz",
-    "sha256": "e7834a33ea49ab484559225ea2b2a67a403355184768ef2abd5dddc77e7a6e8e",
-    "size_bytes": 3270588,
+    "download_url": "https://images.linuxcontainers.org/images/alpine/3.21/amd64/tinycloud/20261109_13%3A00/rootfs.tar.xz",
+    "sha256": "4f4e1939881b96d3ea84b91286058f3cfa535a43c726613523d6ca1031207e72",
+    "size_bytes": 4706064,
     "build_date": "20261109"
   },
   {
@@ -165,37 +176,15 @@
     "build_date": "20261109"
   },
   {
-    "name": "Alpine Linux 3.21 (tinycloud)",
-    "author": "linuxcontainers",
-    "distro": "Alpine Linux",
-    "description": "Official LXC container image for Alpine Linux 3.21 (tinycloud)",
-    "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/alpine/3.21/amd64/tinycloud/20261109_13%3A00/rootfs.tar.xz",
-    "sha256": "4f4e1939881b96d3ea84b91286058f3cfa535a43c726613523d6ca1031207e72",
-    "size_bytes": 4706064,
-    "build_date": "20261109"
-  },
-  {
-    "name": "Alpine Linux 3.22",
-    "author": "linuxcontainers",
-    "distro": "Alpine Linux",
-    "description": "Official LXC container image for Alpine Linux 3.22",
-    "architecture": "aarch64",
-    "download_url": "https://images.linuxcontainers.org/images/alpine/3.22/arm64/default/20261209_13%3A01/rootfs.tar.xz",
-    "sha256": "6d9f6f0e74b10b8cdf0048cca20765c7b2fdc4c3046b2456e10cdc6d5358a775",
-    "size_bytes": 3586336,
-    "build_date": "20261209"
-  },
-  {
     "name": "Alpine Linux 3.22",
     "author": "linuxcontainers",
     "distro": "Alpine Linux",
     "description": "Official LXC container image for Alpine Linux 3.22",
     "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/alpine/3.22/amd64/default/20261209_13%3A00/rootfs.tar.xz",
-    "sha256": "73df64c55b6d4777112893029f1ad0b8ca3921e4fe4762d34e44993760424777",
-    "size_bytes": 3403780,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/alpine/3.22/amd64/default/20261210_13%3A00/rootfs.tar.xz",
+    "sha256": "fda2b4831909d842197b203d4df022f3790bd8f828785dc92a22fcc701f2216f",
+    "size_bytes": 3402636,
+    "build_date": "20261210"
   },
   {
     "name": "Alpine Linux 3.22",
@@ -203,10 +192,21 @@
     "distro": "Alpine Linux",
     "description": "Official LXC container image for Alpine Linux 3.22",
     "architecture": "armhf",
-    "download_url": "https://images.linuxcontainers.org/images/alpine/3.22/armhf/default/20261209_13%3A05/rootfs.tar.xz",
-    "sha256": "9e0a1c27661263a0e51115023279f2c01b883904e3e87992180e4f75ff449dc0",
-    "size_bytes": 2996448,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/alpine/3.22/armhf/default/20261210_13%3A00/rootfs.tar.xz",
+    "sha256": "32b13d624a7bf88d26de689be6fcb04ff3579cb6e5e3d68064572fae827c76bb",
+    "size_bytes": 2992896,
+    "build_date": "20261210"
+  },
+  {
+    "name": "Alpine Linux 3.22",
+    "author": "linuxcontainers",
+    "distro": "Alpine Linux",
+    "description": "Official LXC container image for Alpine Linux 3.22",
+    "architecture": "aarch64",
+    "download_url": "https://images.linuxcontainers.org/images/alpine/3.22/arm64/default/20261210_13%3A01/rootfs.tar.xz",
+    "sha256": "f5bea61f2068bea07b81e8a64273f3626ab0d1c4afb79eef6014fec164eaa28e",
+    "size_bytes": 3585820,
+    "build_date": "20261210"
   },
   {
     "name": "Alpine Linux 3.22 (tinycloud)",
@@ -214,21 +214,10 @@
     "distro": "Alpine Linux",
     "description": "Official LXC container image for Alpine Linux 3.22 (tinycloud)",
     "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/alpine/3.22/amd64/tinycloud/20261209_13%3A00/rootfs.tar.xz",
-    "sha256": "86b98a7dc661a7763247ca36baf50b45fb64f86982ff0c4dabc12a3073dce7d4",
-    "size_bytes": 4906808,
-    "build_date": "20261209"
-  },
-  {
-    "name": "Alpine Linux 3.22 (tinycloud)",
-    "author": "linuxcontainers",
-    "distro": "Alpine Linux",
-    "description": "Official LXC container image for Alpine Linux 3.22 (tinycloud)",
-    "architecture": "armhf",
-    "download_url": "https://images.linuxcontainers.org/images/alpine/3.22/armhf/tinycloud/20261209_13%3A01/rootfs.tar.xz",
-    "sha256": "6df01741190ed5882eb60ece0c2b7e3b695c93973da9d7c051ed3a6317d800bc",
-    "size_bytes": 4343580,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/alpine/3.22/amd64/tinycloud/20261210_13%3A00/rootfs.tar.xz",
+    "sha256": "31138d083c4041557e7b42d57c05810c257cfae623dfa2630d89fceda74468ab",
+    "size_bytes": 4907300,
+    "build_date": "20261210"
   },
   {
     "name": "Alpine Linux 3.22 (tinycloud)",
@@ -236,10 +225,21 @@
     "distro": "Alpine Linux",
     "description": "Official LXC container image for Alpine Linux 3.22 (tinycloud)",
     "architecture": "aarch64",
-    "download_url": "https://images.linuxcontainers.org/images/alpine/3.22/arm64/tinycloud/20261209_13%3A00/rootfs.tar.xz",
-    "sha256": "7ac7cb9f7d4f5c65b360a5df66b60b771c3f5a3df286213c079d881eb2bf21d8",
-    "size_bytes": 4979728,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/alpine/3.22/arm64/tinycloud/20261210_13%3A00/rootfs.tar.xz",
+    "sha256": "4e73d2a6bb7d39ff89ff581c14df4b69b5158aeff73f09d66c40693f0b714ae2",
+    "size_bytes": 4978436,
+    "build_date": "20261210"
+  },
+  {
+    "name": "Alpine Linux 3.22 (tinycloud)",
+    "author": "linuxcontainers",
+    "distro": "Alpine Linux",
+    "description": "Official LXC container image for Alpine Linux 3.22 (tinycloud)",
+    "architecture": "armhf",
+    "download_url": "https://images.linuxcontainers.org/images/alpine/3.22/armhf/tinycloud/20261210_13%3A05/rootfs.tar.xz",
+    "sha256": "22d8e19d54a3c3a44ecbb93194baa4372ec833b981f7a14b1ca12c3f026b7c5a",
+    "size_bytes": 4342240,
+    "build_date": "20261210"
   },
   {
     "name": "Alpine Linux 3.23",
@@ -247,21 +247,10 @@
     "distro": "Alpine Linux",
     "description": "Official LXC container image for Alpine Linux 3.23",
     "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/alpine/3.23/amd64/default/20261209_13%3A00/rootfs.tar.xz",
-    "sha256": "115961c07dea66840c9e005ef90b9f87c4bf2f6140687227daf96b8614787af9",
-    "size_bytes": 3456612,
-    "build_date": "20261209"
-  },
-  {
-    "name": "Alpine Linux 3.23",
-    "author": "linuxcontainers",
-    "distro": "Alpine Linux",
-    "description": "Official LXC container image for Alpine Linux 3.23",
-    "architecture": "armhf",
-    "download_url": "https://images.linuxcontainers.org/images/alpine/3.23/armhf/default/20261209_13%3A02/rootfs.tar.xz",
-    "sha256": "d9a41765bc9a110a7090caf4cbef14b3a5f1dac54a52809d100f69ad8675c082",
-    "size_bytes": 3046824,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/alpine/3.23/amd64/default/20261210_13%3A00/rootfs.tar.xz",
+    "sha256": "cc8b3cc46fb1515bad9c309f3aafdadcbbcbc2145f5d841963b26fd722182823",
+    "size_bytes": 3455128,
+    "build_date": "20261210"
   },
   {
     "name": "Alpine Linux 3.23",
@@ -269,10 +258,21 @@
     "distro": "Alpine Linux",
     "description": "Official LXC container image for Alpine Linux 3.23",
     "architecture": "aarch64",
-    "download_url": "https://images.linuxcontainers.org/images/alpine/3.23/arm64/default/20261209_13%3A01/rootfs.tar.xz",
-    "sha256": "946f34469dba71bc6c2bbaa26eabece28562d9c508d1f9d3ea3c90f1b1d17744",
-    "size_bytes": 3638224,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/alpine/3.23/arm64/default/20261210_13%3A00/rootfs.tar.xz",
+    "sha256": "6a4330f3c55b53b3bcb431b92db7d312066e5aedefb99a1532fd97478fa91caf",
+    "size_bytes": 3637700,
+    "build_date": "20261210"
+  },
+  {
+    "name": "Alpine Linux 3.23",
+    "author": "linuxcontainers",
+    "distro": "Alpine Linux",
+    "description": "Official LXC container image for Alpine Linux 3.23",
+    "architecture": "armhf",
+    "download_url": "https://images.linuxcontainers.org/images/alpine/3.23/armhf/default/20261210_13%3A00/rootfs.tar.xz",
+    "sha256": "b744b986733a54efa41e0b1d3f35aac4d8b3c729bfdc553a2cbc182d50170879",
+    "size_bytes": 3045564,
+    "build_date": "20261210"
   },
   {
     "name": "Alpine Linux 3.23 (tinycloud)",
@@ -280,21 +280,10 @@
     "distro": "Alpine Linux",
     "description": "Official LXC container image for Alpine Linux 3.23 (tinycloud)",
     "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/alpine/3.23/amd64/tinycloud/20261209_13%3A00/rootfs.tar.xz",
-    "sha256": "70a1a3069d938c4e04d6b39891c48c9e3b5a04b3b4930649b589e768c230b48f",
-    "size_bytes": 4969856,
-    "build_date": "20261209"
-  },
-  {
-    "name": "Alpine Linux 3.23 (tinycloud)",
-    "author": "linuxcontainers",
-    "distro": "Alpine Linux",
-    "description": "Official LXC container image for Alpine Linux 3.23 (tinycloud)",
-    "architecture": "armhf",
-    "download_url": "https://images.linuxcontainers.org/images/alpine/3.23/armhf/tinycloud/20261209_13%3A00/rootfs.tar.xz",
-    "sha256": "57f394413dc4f08bad1cbeaaf043249aa68508726432c44a5d46e8d23a601b70",
-    "size_bytes": 4399172,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/alpine/3.23/amd64/tinycloud/20261210_13%3A00/rootfs.tar.xz",
+    "sha256": "06b071646ca0a7e342b49d6d28f764bf2b4a67dcfcf481038e04bde281a59b8e",
+    "size_bytes": 4970244,
+    "build_date": "20261210"
   },
   {
     "name": "Alpine Linux 3.23 (tinycloud)",
@@ -302,32 +291,21 @@
     "distro": "Alpine Linux",
     "description": "Official LXC container image for Alpine Linux 3.23 (tinycloud)",
     "architecture": "aarch64",
-    "download_url": "https://images.linuxcontainers.org/images/alpine/3.23/arm64/tinycloud/20261209_13%3A00/rootfs.tar.xz",
-    "sha256": "eb63c72e1dcbdd19e7e1196bc25e73074a53ec80ec58eee50c6971faaa2d6897",
-    "size_bytes": 5039488,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/alpine/3.23/arm64/tinycloud/20261210_13%3A01/rootfs.tar.xz",
+    "sha256": "a4acff7fe57ce4772514ad99067fddf7f527f566f30cac807bf59efcef625f18",
+    "size_bytes": 5040820,
+    "build_date": "20261210"
   },
   {
-    "name": "Alpine Linux 3.24",
+    "name": "Alpine Linux 3.23 (tinycloud)",
     "author": "linuxcontainers",
     "distro": "Alpine Linux",
-    "description": "Official LXC container image for Alpine Linux 3.24",
+    "description": "Official LXC container image for Alpine Linux 3.23 (tinycloud)",
     "architecture": "armhf",
-    "download_url": "https://images.linuxcontainers.org/images/alpine/3.24/armhf/default/20261209_13%3A00/rootfs.tar.xz",
-    "sha256": "c5d0380b9a9138ed3c2a96249553116515a4e45f1444c5525dc9ce17b93bda86",
-    "size_bytes": 3056500,
-    "build_date": "20261209"
-  },
-  {
-    "name": "Alpine Linux 3.24",
-    "author": "linuxcontainers",
-    "distro": "Alpine Linux",
-    "description": "Official LXC container image for Alpine Linux 3.24",
-    "architecture": "aarch64",
-    "download_url": "https://images.linuxcontainers.org/images/alpine/3.24/arm64/default/20261209_13%3A00/rootfs.tar.xz",
-    "sha256": "5fafef2617eda77398226afb78c3a59a238c61428158df4219cb6be89c59d8b6",
-    "size_bytes": 3647448,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/alpine/3.23/armhf/tinycloud/20261210_13%3A00/rootfs.tar.xz",
+    "sha256": "23db6526a5d15f60755c31dc8da6df596d7c2486380407294ded38435c187f9f",
+    "size_bytes": 4399856,
+    "build_date": "20261210"
   },
   {
     "name": "Alpine Linux 3.24",
@@ -335,10 +313,43 @@
     "distro": "Alpine Linux",
     "description": "Official LXC container image for Alpine Linux 3.24",
     "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/alpine/3.24/amd64/default/20261209_13%3A00/rootfs.tar.xz",
-    "sha256": "db83c7d4d02d0b42341c960afbc00eef37cee03223e09f7397f8df7ac8bbb8cf",
-    "size_bytes": 3466276,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/alpine/3.24/amd64/default/20261210_13%3A00/rootfs.tar.xz",
+    "sha256": "4c1b504384719e1d2009cdcaa5955792f77464dce7aa3803e265634f5091ce07",
+    "size_bytes": 3466760,
+    "build_date": "20261210"
+  },
+  {
+    "name": "Alpine Linux 3.24",
+    "author": "linuxcontainers",
+    "distro": "Alpine Linux",
+    "description": "Official LXC container image for Alpine Linux 3.24",
+    "architecture": "aarch64",
+    "download_url": "https://images.linuxcontainers.org/images/alpine/3.24/arm64/default/20261210_13%3A01/rootfs.tar.xz",
+    "sha256": "f972175f4ead6d658243336970d7ab455beda0d3626e43c98bdfb7dbfe82ca6f",
+    "size_bytes": 3649808,
+    "build_date": "20261210"
+  },
+  {
+    "name": "Alpine Linux 3.24",
+    "author": "linuxcontainers",
+    "distro": "Alpine Linux",
+    "description": "Official LXC container image for Alpine Linux 3.24",
+    "architecture": "armhf",
+    "download_url": "https://images.linuxcontainers.org/images/alpine/3.24/armhf/default/20261210_13%3A05/rootfs.tar.xz",
+    "sha256": "90a150db1bde6376b57f55e90bd15763dede8b93bd664b4bdc320c70d992e10e",
+    "size_bytes": 3057140,
+    "build_date": "20261210"
+  },
+  {
+    "name": "Alpine Linux 3.24 (tinycloud)",
+    "author": "linuxcontainers",
+    "distro": "Alpine Linux",
+    "description": "Official LXC container image for Alpine Linux 3.24 (tinycloud)",
+    "architecture": "x86_64",
+    "download_url": "https://images.linuxcontainers.org/images/alpine/3.24/amd64/tinycloud/20261210_13%3A00/rootfs.tar.xz",
+    "sha256": "fc3d9e8b0806ce4b36dcf24b3d3f2b932f16932c8559eba475c881bded9fe603",
+    "size_bytes": 4942860,
+    "build_date": "20261210"
   },
   {
     "name": "Alpine Linux 3.24 (tinycloud)",
@@ -346,21 +357,10 @@
     "distro": "Alpine Linux",
     "description": "Official LXC container image for Alpine Linux 3.24 (tinycloud)",
     "architecture": "aarch64",
-    "download_url": "https://images.linuxcontainers.org/images/alpine/3.24/arm64/tinycloud/20261209_13%3A00/rootfs.tar.xz",
-    "sha256": "7e3839320335127ca770fc6ec3ab3f618adebee716259f0917f263c6b656c1e2",
-    "size_bytes": 5013428,
-    "build_date": "20261209"
-  },
-  {
-    "name": "Alpine Linux 3.24 (tinycloud)",
-    "author": "linuxcontainers",
-    "distro": "Alpine Linux",
-    "description": "Official LXC container image for Alpine Linux 3.24 (tinycloud)",
-    "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/alpine/3.24/amd64/tinycloud/20261209_13%3A00/rootfs.tar.xz",
-    "sha256": "57ffdca1f996fde29840fb9d2ca9a8493f60d7d10e38b8399c7b7841f2d42db2",
-    "size_bytes": 4942328,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/alpine/3.24/arm64/tinycloud/20261210_13%3A00/rootfs.tar.xz",
+    "sha256": "81649359de32213f0d10d15d793f42dfda2ebe0a3ff58f52c26196ea8feda032",
+    "size_bytes": 5011680,
+    "build_date": "20261210"
   },
   {
     "name": "Alpine Linux 3.24 (tinycloud)",
@@ -368,10 +368,10 @@
     "distro": "Alpine Linux",
     "description": "Official LXC container image for Alpine Linux 3.24 (tinycloud)",
     "architecture": "armhf",
-    "download_url": "https://images.linuxcontainers.org/images/alpine/3.24/armhf/tinycloud/20261209_13%3A00/rootfs.tar.xz",
-    "sha256": "c37bf36ba0cb9c55608cfddf60b1b04b08b271d71818017552f62c477fc30379",
-    "size_bytes": 4389596,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/alpine/3.24/armhf/tinycloud/20261210_13%3A00/rootfs.tar.xz",
+    "sha256": "5f9da78a5186c827e4be37101aee3e624530fa984bdcc215fea7f9ed77fdd076",
+    "size_bytes": 4390576,
+    "build_date": "20261210"
   },
   {
     "name": "Alpine Linux 3.25",
@@ -379,21 +379,10 @@
     "distro": "Alpine Linux",
     "description": "Official LXC container image for Alpine Linux 3.25",
     "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/alpine/3.25/amd64/default/20261209_13%3A00/rootfs.tar.xz",
-    "sha256": "a8771696f27e6065d65cc96b3df3ac1b71e67b400425e8bdbf14ac86d8e6e519",
-    "size_bytes": 3482632,
-    "build_date": "20261209"
-  },
-  {
-    "name": "Alpine Linux 3.25",
-    "author": "linuxcontainers",
-    "distro": "Alpine Linux",
-    "description": "Official LXC container image for Alpine Linux 3.25",
-    "architecture": "armhf",
-    "download_url": "https://images.linuxcontainers.org/images/alpine/3.25/armhf/default/20261209_13%3A03/rootfs.tar.xz",
-    "sha256": "333fd674e2a24b2f631aac4883ab964199eb4bee647fa5c7721fc2d3aaa7177c",
-    "size_bytes": 3074200,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/alpine/3.25/amd64/default/20261210_13%3A00/rootfs.tar.xz",
+    "sha256": "ed0ed5f766b66e87e5e9f87beaefaac980cefb9c5b57d25f0419376b85defbef",
+    "size_bytes": 3482892,
+    "build_date": "20261210"
   },
   {
     "name": "Alpine Linux 3.25",
@@ -401,10 +390,21 @@
     "distro": "Alpine Linux",
     "description": "Official LXC container image for Alpine Linux 3.25",
     "architecture": "aarch64",
-    "download_url": "https://images.linuxcontainers.org/images/alpine/3.25/arm64/default/20261209_13%3A00/rootfs.tar.xz",
-    "sha256": "a7a5ca6a5e8f4945c049a4f528604795827bffa3e114854e5150b6dda26e7eb3",
-    "size_bytes": 3662384,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/alpine/3.25/arm64/default/20261210_13%3A00/rootfs.tar.xz",
+    "sha256": "77c2d504f189ecad91d72ca581bc2ad32fcf032953226adfec20ae139277b00c",
+    "size_bytes": 3663868,
+    "build_date": "20261210"
+  },
+  {
+    "name": "Alpine Linux 3.25",
+    "author": "linuxcontainers",
+    "distro": "Alpine Linux",
+    "description": "Official LXC container image for Alpine Linux 3.25",
+    "architecture": "armhf",
+    "download_url": "https://images.linuxcontainers.org/images/alpine/3.25/armhf/default/20261210_13%3A02/rootfs.tar.xz",
+    "sha256": "4e3f02174fdd37457329a0584ae0e050d5f62eb78f346dcecfd4b769c8f6fdb0",
+    "size_bytes": 3073564,
+    "build_date": "20261210"
   },
   {
     "name": "Alpine Linux 3.25 (tinycloud)",
@@ -412,21 +412,10 @@
     "distro": "Alpine Linux",
     "description": "Official LXC container image for Alpine Linux 3.25 (tinycloud)",
     "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/alpine/3.25/amd64/tinycloud/20261209_13%3A00/rootfs.tar.xz",
-    "sha256": "2318920194d3187be9301c65307298c595fdb9b10ac327a4faca127168e4b239",
-    "size_bytes": 5045784,
-    "build_date": "20261209"
-  },
-  {
-    "name": "Alpine Linux 3.25 (tinycloud)",
-    "author": "linuxcontainers",
-    "distro": "Alpine Linux",
-    "description": "Official LXC container image for Alpine Linux 3.25 (tinycloud)",
-    "architecture": "armhf",
-    "download_url": "https://images.linuxcontainers.org/images/alpine/3.25/armhf/tinycloud/20261209_13%3A00/rootfs.tar.xz",
-    "sha256": "111aacb6bfbdd882d5c628502727c87f3e5ddb1bcac49d73f082b8c4c81b421c",
-    "size_bytes": 4463368,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/alpine/3.25/amd64/tinycloud/20261210_13%3A00/rootfs.tar.xz",
+    "sha256": "90cba507d1740ffcde6050e820e59007dbbf0a5fcf54721ea58551bb74e9ce28",
+    "size_bytes": 5045344,
+    "build_date": "20261210"
   },
   {
     "name": "Alpine Linux 3.25 (tinycloud)",
@@ -434,32 +423,21 @@
     "distro": "Alpine Linux",
     "description": "Official LXC container image for Alpine Linux 3.25 (tinycloud)",
     "architecture": "aarch64",
-    "download_url": "https://images.linuxcontainers.org/images/alpine/3.25/arm64/tinycloud/20261209_13%3A00/rootfs.tar.xz",
-    "sha256": "0cc8b5720dd30e4ea70d58141366d2963169116984683c3aa23aa0d5389dec8a",
-    "size_bytes": 5102556,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/alpine/3.25/arm64/tinycloud/20261210_13%3A00/rootfs.tar.xz",
+    "sha256": "791d6427105fccb1bd27f9f4d6f3b0f938a5aacca10d38134e24f60d77411734",
+    "size_bytes": 5106916,
+    "build_date": "20261210"
   },
   {
-    "name": "Alpine Linux edge",
+    "name": "Alpine Linux 3.25 (tinycloud)",
     "author": "linuxcontainers",
     "distro": "Alpine Linux",
-    "description": "Official LXC container image for Alpine Linux edge",
+    "description": "Official LXC container image for Alpine Linux 3.25 (tinycloud)",
     "architecture": "armhf",
-    "download_url": "https://images.linuxcontainers.org/images/alpine/edge/armhf/default/20261209_13%3A01/rootfs.tar.xz",
-    "sha256": "2f5975bac86f2adab0bd0d0a27654ad8ce7eb8f64187e23c9c2c9899c64b8ef2",
-    "size_bytes": 3072576,
-    "build_date": "20261209"
-  },
-  {
-    "name": "Alpine Linux edge",
-    "author": "linuxcontainers",
-    "distro": "Alpine Linux",
-    "description": "Official LXC container image for Alpine Linux edge",
-    "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/alpine/edge/amd64/default/20261209_13%3A00/rootfs.tar.xz",
-    "sha256": "bc07b703ba305731f0029acb2235e481deac6f537791d3dcbe84ec3a7ecdcc15",
-    "size_bytes": 3484088,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/alpine/3.25/armhf/tinycloud/20261210_13%3A03/rootfs.tar.xz",
+    "sha256": "71b432975e0e50b57df1008a62b42061ee4d66cf452502e39d7a234487a0eaeb",
+    "size_bytes": 4467820,
+    "build_date": "20261210"
   },
   {
     "name": "Alpine Linux edge",
@@ -467,21 +445,32 @@
     "distro": "Alpine Linux",
     "description": "Official LXC container image for Alpine Linux edge",
     "architecture": "aarch64",
-    "download_url": "https://images.linuxcontainers.org/images/alpine/edge/arm64/default/20261209_13%3A00/rootfs.tar.xz",
-    "sha256": "32d8a5ef5e97d84f65b72f4173d330a9491d47ac1880f26015779750d3a4958a",
-    "size_bytes": 3664992,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/alpine/edge/arm64/default/20261210_13%3A01/rootfs.tar.xz",
+    "sha256": "de2e3961e75522044adf14c81626700a6365b1d6f2b20a39396209e7794540b8",
+    "size_bytes": 3666964,
+    "build_date": "20261210"
   },
   {
-    "name": "Alpine Linux edge (tinycloud)",
+    "name": "Alpine Linux edge",
     "author": "linuxcontainers",
     "distro": "Alpine Linux",
-    "description": "Official LXC container image for Alpine Linux edge (tinycloud)",
+    "description": "Official LXC container image for Alpine Linux edge",
     "architecture": "armhf",
-    "download_url": "https://images.linuxcontainers.org/images/alpine/edge/armhf/tinycloud/20261209_13%3A00/rootfs.tar.xz",
-    "sha256": "43d4b30e2ef6f2c5e16111efd6cf8d07574787e6f447095a0e048058014ef7d1",
-    "size_bytes": 4468936,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/alpine/edge/armhf/default/20261210_13%3A05/rootfs.tar.xz",
+    "sha256": "d4994ae03695bfc01e876cea9b33d9167e12a4444413e9b0065eeba9251e4419",
+    "size_bytes": 3076140,
+    "build_date": "20261210"
+  },
+  {
+    "name": "Alpine Linux edge",
+    "author": "linuxcontainers",
+    "distro": "Alpine Linux",
+    "description": "Official LXC container image for Alpine Linux edge",
+    "architecture": "x86_64",
+    "download_url": "https://images.linuxcontainers.org/images/alpine/edge/amd64/default/20261210_13%3A00/rootfs.tar.xz",
+    "sha256": "d7ad9ba52f16f038dd564b989ee35a228f68cd5c6541fbc7dcc49ad5894f7f8c",
+    "size_bytes": 3485824,
+    "build_date": "20261210"
   },
   {
     "name": "Alpine Linux edge (tinycloud)",
@@ -489,10 +478,10 @@
     "distro": "Alpine Linux",
     "description": "Official LXC container image for Alpine Linux edge (tinycloud)",
     "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/alpine/edge/amd64/tinycloud/20261209_13%3A00/rootfs.tar.xz",
-    "sha256": "1b9362571a0194bb248d637b9b355006792d13af3c6b661abff8e50811bcec35",
-    "size_bytes": 5045348,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/alpine/edge/amd64/tinycloud/20261210_13%3A00/rootfs.tar.xz",
+    "sha256": "6a0f10d7295bd4bd223c196bddb0923befc72cbb9c9b8e573cdf2c5f0d99a9bf",
+    "size_bytes": 5051324,
+    "build_date": "20261210"
   },
   {
     "name": "Alpine Linux edge (tinycloud)",
@@ -500,10 +489,21 @@
     "distro": "Alpine Linux",
     "description": "Official LXC container image for Alpine Linux edge (tinycloud)",
     "architecture": "aarch64",
-    "download_url": "https://images.linuxcontainers.org/images/alpine/edge/arm64/tinycloud/20261209_13%3A01/rootfs.tar.xz",
-    "sha256": "76db8dc18958ab4208f291e14cd210f639f73dee325cd35ec00f49af74eeafa9",
-    "size_bytes": 5104008,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/alpine/edge/arm64/tinycloud/20261210_13%3A01/rootfs.tar.xz",
+    "sha256": "de6033246fea2e3f17d7962709e464b191d7ed0eb99b4fe8a0e6a0b817d0f354",
+    "size_bytes": 5110356,
+    "build_date": "20261210"
+  },
+  {
+    "name": "Alpine Linux edge (tinycloud)",
+    "author": "linuxcontainers",
+    "distro": "Alpine Linux",
+    "description": "Official LXC container image for Alpine Linux edge (tinycloud)",
+    "architecture": "armhf",
+    "download_url": "https://images.linuxcontainers.org/images/alpine/edge/armhf/tinycloud/20261210_13%3A04/rootfs.tar.xz",
+    "sha256": "1f0e30b24dfd08cb37fd37254ed49a95acd1494f81d8dd790399fcb8ab16d22f",
+    "size_bytes": 4469848,
+    "build_date": "20261210"
   },
   {
     "name": "Amazon Linux 2023",
@@ -521,17 +521,6 @@
     "author": "linuxcontainers",
     "distro": "Arch Linux",
     "description": "Official LXC container image for Arch Linux current",
-    "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/archlinux/current/amd64/default/20261210_04%3A18/rootfs.tar.xz",
-    "sha256": "566923a9c27bede1b7b689eeb43cb1600fe1e4be5cb0cc47bb7daac7aa07a16d",
-    "size_bytes": 187752080,
-    "build_date": "20261210"
-  },
-  {
-    "name": "Arch Linux current",
-    "author": "linuxcontainers",
-    "distro": "Arch Linux",
-    "description": "Official LXC container image for Arch Linux current",
     "architecture": "aarch64",
     "download_url": "https://images.linuxcontainers.org/images/archlinux/current/arm64/default/20261210_04%3A18/rootfs.tar.xz",
     "sha256": "e6fa8e617187972c829c388d438b51fa0e904dc3985de31612ebf87266ad6e5d",
@@ -539,14 +528,14 @@
     "build_date": "20261210"
   },
   {
-    "name": "BusyBox 1.38.0",
+    "name": "Arch Linux current",
     "author": "linuxcontainers",
-    "distro": "BusyBox",
-    "description": "Official LXC container image for BusyBox 1.38.0",
+    "distro": "Arch Linux",
+    "description": "Official LXC container image for Arch Linux current",
     "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/busybox/1.38.0/amd64/default/20261210_06%3A00/rootfs.tar.xz",
-    "sha256": "4b0aab5745a336586639b963dccfa6a6cb98764aa3e5017f0be7c23cdba61c7d",
-    "size_bytes": 1083480,
+    "download_url": "https://images.linuxcontainers.org/images/archlinux/current/amd64/default/20261210_04%3A18/rootfs.tar.xz",
+    "sha256": "566923a9c27bede1b7b689eeb43cb1600fe1e4be5cb0cc47bb7daac7aa07a16d",
+    "size_bytes": 187752080,
     "build_date": "20261210"
   },
   {
@@ -561,15 +550,15 @@
     "build_date": "20261210"
   },
   {
-    "name": "CentOS 10-Stream",
+    "name": "BusyBox 1.38.0",
     "author": "linuxcontainers",
-    "distro": "CentOS",
-    "description": "Official LXC container image for CentOS 10-Stream",
-    "architecture": "aarch64",
-    "download_url": "https://images.linuxcontainers.org/images/centos/10-Stream/arm64/default/20261208_07%3A08/rootfs.tar.xz",
-    "sha256": "648dfbba105f62ddf9e5b75b8f10d14a0a05ace86dcb3fadb97cf475ca2d2efd",
-    "size_bytes": 79948180,
-    "build_date": "20261208"
+    "distro": "BusyBox",
+    "description": "Official LXC container image for BusyBox 1.38.0",
+    "architecture": "x86_64",
+    "download_url": "https://images.linuxcontainers.org/images/busybox/1.38.0/amd64/default/20261210_06%3A00/rootfs.tar.xz",
+    "sha256": "4b0aab5745a336586639b963dccfa6a6cb98764aa3e5017f0be7c23cdba61c7d",
+    "size_bytes": 1083480,
+    "build_date": "20261210"
   },
   {
     "name": "CentOS 10-Stream",
@@ -580,6 +569,17 @@
     "download_url": "https://images.linuxcontainers.org/images/centos/10-Stream/amd64/default/20261208_07%3A08/rootfs.tar.xz",
     "sha256": "5bd217517f8e711154fd0da1501241eb2a5ae07680d8480f79903c344f3ee799",
     "size_bytes": 88368056,
+    "build_date": "20261208"
+  },
+  {
+    "name": "CentOS 10-Stream",
+    "author": "linuxcontainers",
+    "distro": "CentOS",
+    "description": "Official LXC container image for CentOS 10-Stream",
+    "architecture": "aarch64",
+    "download_url": "https://images.linuxcontainers.org/images/centos/10-Stream/arm64/default/20261208_07%3A08/rootfs.tar.xz",
+    "sha256": "648dfbba105f62ddf9e5b75b8f10d14a0a05ace86dcb3fadb97cf475ca2d2efd",
+    "size_bytes": 79948180,
     "build_date": "20261208"
   },
   {
@@ -610,21 +610,10 @@
     "distro": "Debian GNU/Linux",
     "description": "Official LXC container image for Debian GNU/Linux bookworm",
     "architecture": "aarch64",
-    "download_url": "https://images.linuxcontainers.org/images/debian/bookworm/arm64/default/20261209_05%3A24/rootfs.tar.xz",
-    "sha256": "8387c5c5c3390d2bb588f56c4748ef910414b7e742cfbca0c94b288e4205f5fd",
-    "size_bytes": 94949932,
-    "build_date": "20261209"
-  },
-  {
-    "name": "Debian GNU/Linux bookworm",
-    "author": "linuxcontainers",
-    "distro": "Debian GNU/Linux",
-    "description": "Official LXC container image for Debian GNU/Linux bookworm",
-    "architecture": "armhf",
-    "download_url": "https://images.linuxcontainers.org/images/debian/bookworm/armhf/default/20261209_05%3A42/rootfs.tar.xz",
-    "sha256": "0e4c6fb6e325374262547b048f815ba92e3461746a897f894cc2fd969986c329",
-    "size_bytes": 79471172,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/debian/bookworm/arm64/default/20261210_05%3A24/rootfs.tar.xz",
+    "sha256": "cfa5134d05cfa3aa185f77e499599e765a9c338d4863e0b2b29f949cdb496fa7",
+    "size_bytes": 94942056,
+    "build_date": "20261210"
   },
   {
     "name": "Debian GNU/Linux bookworm",
@@ -632,21 +621,21 @@
     "distro": "Debian GNU/Linux",
     "description": "Official LXC container image for Debian GNU/Linux bookworm",
     "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/debian/bookworm/amd64/default/20261209_05%3A24/rootfs.tar.xz",
-    "sha256": "b4a05002020483edfdacfa8b7c0113181843f8e895c64c4d6398115a17aaac3d",
-    "size_bytes": 98772544,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/debian/bookworm/amd64/default/20261210_06%3A06/rootfs.tar.xz",
+    "sha256": "85a63412e6c6ebd879e254dd78bc5d99ddc0934a81775a860d27a9c0f94f5d97",
+    "size_bytes": 98754100,
+    "build_date": "20261210"
   },
   {
-    "name": "Debian GNU/Linux forky",
+    "name": "Debian GNU/Linux bookworm",
     "author": "linuxcontainers",
     "distro": "Debian GNU/Linux",
-    "description": "Official LXC container image for Debian GNU/Linux forky",
-    "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/debian/forky/amd64/default/20261209_05%3A24/rootfs.tar.xz",
-    "sha256": "9554dd3a9c295d0bc22ecd74c8297f7f8f4bac9eccd5a5fc41c40568aa83dc03",
-    "size_bytes": 94061492,
-    "build_date": "20261209"
+    "description": "Official LXC container image for Debian GNU/Linux bookworm",
+    "architecture": "armhf",
+    "download_url": "https://images.linuxcontainers.org/images/debian/bookworm/armhf/default/20261210_05%3A24/rootfs.tar.xz",
+    "sha256": "e4e5734923a735c3cdd0c3cff63d3b0f14606acfed3c6f4001b1274c7cc07fd4",
+    "size_bytes": 79490284,
+    "build_date": "20261210"
   },
   {
     "name": "Debian GNU/Linux forky",
@@ -654,10 +643,21 @@
     "distro": "Debian GNU/Linux",
     "description": "Official LXC container image for Debian GNU/Linux forky",
     "architecture": "aarch64",
-    "download_url": "https://images.linuxcontainers.org/images/debian/forky/arm64/default/20261209_05%3A24/rootfs.tar.xz",
-    "sha256": "2733120c82f6c664a5d2c471badf752a770fd080bfb09e17cba678092a466d21",
-    "size_bytes": 89683656,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/debian/forky/arm64/default/20261210_05%3A24/rootfs.tar.xz",
+    "sha256": "55c852595c581d2bcedb79948f5f9d21d1b3c43f4ece6d1d750fa95410349a9f",
+    "size_bytes": 89736600,
+    "build_date": "20261210"
+  },
+  {
+    "name": "Debian GNU/Linux forky",
+    "author": "linuxcontainers",
+    "distro": "Debian GNU/Linux",
+    "description": "Official LXC container image for Debian GNU/Linux forky",
+    "architecture": "x86_64",
+    "download_url": "https://images.linuxcontainers.org/images/debian/forky/amd64/default/20261210_05%3A24/rootfs.tar.xz",
+    "sha256": "beb0cffc8da725eea6d861275c62dda84319ad431349a2e64ea4bd8e23787f0f",
+    "size_bytes": 94095488,
+    "build_date": "20261210"
   },
   {
     "name": "Debian GNU/Linux forky",
@@ -665,21 +665,10 @@
     "distro": "Debian GNU/Linux",
     "description": "Official LXC container image for Debian GNU/Linux forky",
     "architecture": "armhf",
-    "download_url": "https://images.linuxcontainers.org/images/debian/forky/armhf/default/20261209_05%3A24/rootfs.tar.xz",
-    "sha256": "3b58f94045c4666930627b304fdda7fa4863db37be34518fe60dca291b1dc2e8",
-    "size_bytes": 83319020,
-    "build_date": "20261209"
-  },
-  {
-    "name": "Debian GNU/Linux trixie",
-    "author": "linuxcontainers",
-    "distro": "Debian GNU/Linux",
-    "description": "Official LXC container image for Debian GNU/Linux trixie",
-    "architecture": "aarch64",
-    "download_url": "https://images.linuxcontainers.org/images/debian/trixie/arm64/default/20261209_05%3A24/rootfs.tar.xz",
-    "sha256": "d5226cb79316e6e724b37c9fc9fc2cb581eb65b2cda3879bcabcadbc50a45985",
-    "size_bytes": 90370168,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/debian/forky/armhf/default/20261210_05%3A24/rootfs.tar.xz",
+    "sha256": "dec4e0611a87ab884014acd27bce8d37908c8bed27556db54412be4b1587b746",
+    "size_bytes": 83430372,
+    "build_date": "20261210"
   },
   {
     "name": "Debian GNU/Linux trixie",
@@ -687,10 +676,21 @@
     "distro": "Debian GNU/Linux",
     "description": "Official LXC container image for Debian GNU/Linux trixie",
     "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/debian/trixie/amd64/default/20261209_05%3A24/rootfs.tar.xz",
-    "sha256": "3613f377803d99ab96d6b7db1d439b679d0ebf78d5ed5f5bc44bdc5eb23ac5fd",
-    "size_bytes": 93261844,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/debian/trixie/amd64/default/20261210_05%3A24/rootfs.tar.xz",
+    "sha256": "57e4655217d576ae523f53d06e5907f926b3e94ac9abb80f2a455581ac0c8ec7",
+    "size_bytes": 93270788,
+    "build_date": "20261210"
+  },
+  {
+    "name": "Debian GNU/Linux trixie",
+    "author": "linuxcontainers",
+    "distro": "Debian GNU/Linux",
+    "description": "Official LXC container image for Debian GNU/Linux trixie",
+    "architecture": "aarch64",
+    "download_url": "https://images.linuxcontainers.org/images/debian/trixie/arm64/default/20261210_05%3A24/rootfs.tar.xz",
+    "sha256": "7f9c68fe892b71a4676fcc60233c34c09c8491e00086f031f225c9171cdc7c29",
+    "size_bytes": 90405484,
+    "build_date": "20261210"
   },
   {
     "name": "Debian GNU/Linux trixie",
@@ -698,10 +698,10 @@
     "distro": "Debian GNU/Linux",
     "description": "Official LXC container image for Debian GNU/Linux trixie",
     "architecture": "armhf",
-    "download_url": "https://images.linuxcontainers.org/images/debian/trixie/armhf/default/20261209_05%3A24/rootfs.tar.xz",
-    "sha256": "0ead160ba25b19c4e1f613b1c6b2dde187ee1e931ff442dfd8ab862f10aa1609",
-    "size_bytes": 83714808,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/debian/trixie/armhf/default/20261210_05%3A44/rootfs.tar.xz",
+    "sha256": "9ef0df49a5dcedef8df2801b3de52fbf623fb28c39a2037732429ffc9bf80224",
+    "size_bytes": 83681236,
+    "build_date": "20261210"
   },
   {
     "name": "Devuan daedalus",
@@ -709,10 +709,10 @@
     "distro": "Devuan",
     "description": "Official LXC container image for Devuan daedalus",
     "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/devuan/daedalus/amd64/default/20261209_11%3A50/rootfs.tar.xz",
-    "sha256": "5b380abb0d4320673a1caf02111ebab380c7781b3e2ccc9a721c24055030195a",
-    "size_bytes": 88175060,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/devuan/daedalus/amd64/default/20261210_11%3A50/rootfs.tar.xz",
+    "sha256": "5a8f0635633e3c723ad0dab2c66f0c408d34734542458969fff71fd7efb46440",
+    "size_bytes": 88186512,
+    "build_date": "20261210"
   },
   {
     "name": "Devuan daedalus",
@@ -720,10 +720,10 @@
     "distro": "Devuan",
     "description": "Official LXC container image for Devuan daedalus",
     "architecture": "aarch64",
-    "download_url": "https://images.linuxcontainers.org/images/devuan/daedalus/arm64/default/20261209_11%3A50/rootfs.tar.xz",
-    "sha256": "260131ac7effc64b5086f08e01835ebe657128c16c800d556b5af064e5e95fd3",
-    "size_bytes": 85670584,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/devuan/daedalus/arm64/default/20261210_11%3A50/rootfs.tar.xz",
+    "sha256": "989302da1bd0b39f4722211d95376629c40b569bd880688903684b6a5709a5d0",
+    "size_bytes": 85674052,
+    "build_date": "20261210"
   },
   {
     "name": "Devuan excalibur",
@@ -731,10 +731,10 @@
     "distro": "Devuan",
     "description": "Official LXC container image for Devuan excalibur",
     "architecture": "aarch64",
-    "download_url": "https://images.linuxcontainers.org/images/devuan/excalibur/arm64/default/20261209_11%3A50/rootfs.tar.xz",
-    "sha256": "79fdbba46437034380d306f509b06b907fa0285029dfc85a08cd74ad56115fdb",
-    "size_bytes": 82136036,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/devuan/excalibur/arm64/default/20261210_11%3A50/rootfs.tar.xz",
+    "sha256": "3c812086c38beaa40afec59e4bc541cacd8921644f885997d582bd80725d33d2",
+    "size_bytes": 82158036,
+    "build_date": "20261210"
   },
   {
     "name": "Devuan excalibur",
@@ -742,9 +742,20 @@
     "distro": "Devuan",
     "description": "Official LXC container image for Devuan excalibur",
     "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/devuan/excalibur/amd64/default/20261209_11%3A50/rootfs.tar.xz",
-    "sha256": "f119961515d66481da2cea5d1f604ce7b1ebc9a9ec6c2b473f6eb9e063c0405a",
-    "size_bytes": 84135020,
+    "download_url": "https://images.linuxcontainers.org/images/devuan/excalibur/amd64/default/20261210_11%3A50/rootfs.tar.xz",
+    "sha256": "b27588434aa35e7f5dcc1008cf4efb6fe6b35ea695f818d10eb088321fa1b155",
+    "size_bytes": 84157652,
+    "build_date": "20261210"
+  },
+  {
+    "name": "Fedora 43",
+    "author": "linuxcontainers",
+    "distro": "Fedora",
+    "description": "Official LXC container image for Fedora 43",
+    "architecture": "aarch64",
+    "download_url": "https://images.linuxcontainers.org/images/fedora/43/arm64/default/20261209_20%3A33/rootfs.tar.xz",
+    "sha256": "9b0bf7138993db00006b37da173aa2f44b0410d876c7e4731e8586371595ed3b",
+    "size_bytes": 92247012,
     "build_date": "20261209"
   },
   {
@@ -759,15 +770,15 @@
     "build_date": "20261209"
   },
   {
-    "name": "Fedora 43",
+    "name": "Fedora 44",
     "author": "linuxcontainers",
     "distro": "Fedora",
-    "description": "Official LXC container image for Fedora 43",
-    "architecture": "aarch64",
-    "download_url": "https://images.linuxcontainers.org/images/fedora/43/arm64/default/20261209_20%3A33/rootfs.tar.xz",
-    "sha256": "9b0bf7138993db00006b37da173aa2f44b0410d876c7e4731e8586371595ed3b",
-    "size_bytes": 92247012,
-    "build_date": "20261209"
+    "description": "Official LXC container image for Fedora 44",
+    "architecture": "x86_64",
+    "download_url": "https://images.linuxcontainers.org/images/fedora/44/amd64/default/20261210_20%3A33/rootfs.tar.xz",
+    "sha256": "7ea9a9f0dccb497307ab9089081e4c24261eefa09b29394f337b4dd31099fb77",
+    "size_bytes": 99373460,
+    "build_date": "20261210"
   },
   {
     "name": "Fedora 44",
@@ -775,32 +786,10 @@
     "distro": "Fedora",
     "description": "Official LXC container image for Fedora 44",
     "architecture": "aarch64",
-    "download_url": "https://images.linuxcontainers.org/images/fedora/44/arm64/default/20261209_20%3A33/rootfs.tar.xz",
-    "sha256": "1428f90f8ef7508edbef4baf223adfb7962f85e535821dd0c44337106908de58",
-    "size_bytes": 93494028,
-    "build_date": "20261209"
-  },
-  {
-    "name": "Fedora 44",
-    "author": "linuxcontainers",
-    "distro": "Fedora",
-    "description": "Official LXC container image for Fedora 44",
-    "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/fedora/44/amd64/default/20261209_20%3A33/rootfs.tar.xz",
-    "sha256": "5d26fe5d3297e485d79881c50da47ed604e66957035d53ae8073797047cf27fb",
-    "size_bytes": 99366104,
-    "build_date": "20261209"
-  },
-  {
-    "name": "Fedora 45",
-    "author": "linuxcontainers",
-    "distro": "Fedora",
-    "description": "Official LXC container image for Fedora 45",
-    "architecture": "aarch64",
-    "download_url": "https://images.linuxcontainers.org/images/fedora/45/arm64/default/20261209_20%3A33/rootfs.tar.xz",
-    "sha256": "e9554a72639bcba93fb2722125541a992b2aec0ada5efa46f9b9890f66152eea",
-    "size_bytes": 131245056,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/fedora/44/arm64/default/20261210_20%3A33/rootfs.tar.xz",
+    "sha256": "ed220026a47fcbc3a571d939d3d1c9aae88578e6fcb9ba622654f5e363a2b96a",
+    "size_bytes": 93488504,
+    "build_date": "20261210"
   },
   {
     "name": "Fedora 45",
@@ -808,10 +797,21 @@
     "distro": "Fedora",
     "description": "Official LXC container image for Fedora 45",
     "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/fedora/45/amd64/default/20261209_20%3A33/rootfs.tar.xz",
-    "sha256": "92206d4f6720339f7539b359634b36ae35b11b86d42a1b68d2a35686282f4776",
-    "size_bytes": 138479340,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/fedora/45/amd64/default/20261210_20%3A33/rootfs.tar.xz",
+    "sha256": "8c625ad0076f2a0b3714cf598c275dbdb25e65b43b51fd7624eda273a635459c",
+    "size_bytes": 138473880,
+    "build_date": "20261210"
+  },
+  {
+    "name": "Fedora 45",
+    "author": "linuxcontainers",
+    "distro": "Fedora",
+    "description": "Official LXC container image for Fedora 45",
+    "architecture": "aarch64",
+    "download_url": "https://images.linuxcontainers.org/images/fedora/45/arm64/default/20261210_20%3A33/rootfs.tar.xz",
+    "sha256": "552d2c9680ebd8719d85d03433c911dcf7e8cae8467e9ce797fd58a017a8804e",
+    "size_bytes": 131251536,
+    "build_date": "20261210"
   },
   {
     "name": "Gentoo current (openrc)",
@@ -819,10 +819,10 @@
     "distro": "Gentoo",
     "description": "Official LXC container image for Gentoo current (openrc)",
     "architecture": "aarch64",
-    "download_url": "https://images.linuxcontainers.org/images/gentoo/current/arm64/openrc/20261209_16%3A07/rootfs.tar.xz",
-    "sha256": "28b1a22d9f28a4e9f89e30f050be41fc10ffc55da24e0f4f25e7f81775acadf5",
-    "size_bytes": 251288712,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/gentoo/current/arm64/openrc/20261210_16%3A07/rootfs.tar.xz",
+    "sha256": "bdaa47a1191fb364b3b2a963df0e56db328b85055ebc1674acf60d7c2d3fcfa7",
+    "size_bytes": 251299296,
+    "build_date": "20261210"
   },
   {
     "name": "Gentoo current (openrc)",
@@ -830,10 +830,10 @@
     "distro": "Gentoo",
     "description": "Official LXC container image for Gentoo current (openrc)",
     "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/gentoo/current/amd64/openrc/20261209_16%3A07/rootfs.tar.xz",
-    "sha256": "67aa5696c39cc82ae70c2be8c154734f9afe717fd54bd420417f4f17c5f151a4",
-    "size_bytes": 280407420,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/gentoo/current/amd64/openrc/20261210_16%3A07/rootfs.tar.xz",
+    "sha256": "066ff4cf682ca57f8e3b3350dbacc3cb0e3e8d2ee34a0c0c8dbe689563812ba2",
+    "size_bytes": 280396368,
+    "build_date": "20261210"
   },
   {
     "name": "Gentoo current (systemd)",
@@ -841,10 +841,10 @@
     "distro": "Gentoo",
     "description": "Official LXC container image for Gentoo current (systemd)",
     "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/gentoo/current/amd64/systemd/20261209_16%3A07/rootfs.tar.xz",
-    "sha256": "18f0de2425ccb2408c5f8cfe18ce0cbd6ec6aaf698a77ec8bb5c6c3f9f5b2c3f",
-    "size_bytes": 294692960,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/gentoo/current/amd64/systemd/20261210_16%3A07/rootfs.tar.xz",
+    "sha256": "3fe6309a88fc63525410241ffdcf1ccc4e53a5f5e1561cb9ff8823e8b202b8d9",
+    "size_bytes": 294694304,
+    "build_date": "20261210"
   },
   {
     "name": "Gentoo current (systemd)",
@@ -852,21 +852,10 @@
     "distro": "Gentoo",
     "description": "Official LXC container image for Gentoo current (systemd)",
     "architecture": "aarch64",
-    "download_url": "https://images.linuxcontainers.org/images/gentoo/current/arm64/systemd/20261209_16%3A07/rootfs.tar.xz",
-    "sha256": "9c5d9a3199d4c007d2662d9f5bc473e0cb68e8d372b2666d118c32bd2001cc16",
-    "size_bytes": 264519204,
-    "build_date": "20261209"
-  },
-  {
-    "name": "Kali Linux current",
-    "author": "linuxcontainers",
-    "distro": "Kali Linux",
-    "description": "Official LXC container image for Kali Linux current",
-    "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/kali/current/amd64/default/20261209_17%3A14/rootfs.tar.xz",
-    "sha256": "0128d3c1ff5c0c92e55a074522f58869a45dfd01384b55fca56b36f4422c7585",
-    "size_bytes": 82447528,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/gentoo/current/arm64/systemd/20261210_16%3A07/rootfs.tar.xz",
+    "sha256": "254c22fbf51ff6cc11c4d9a7815127572331dbf969f47af52acaba70a26aa02a",
+    "size_bytes": 264480920,
+    "build_date": "20261210"
   },
   {
     "name": "Kali Linux current",
@@ -874,10 +863,21 @@
     "distro": "Kali Linux",
     "description": "Official LXC container image for Kali Linux current",
     "architecture": "aarch64",
-    "download_url": "https://images.linuxcontainers.org/images/kali/current/arm64/default/20261209_17%3A14/rootfs.tar.xz",
-    "sha256": "37366b1f93f1acc42db017e94e2e4096d86161608317f9ff7183ecae66f284f9",
-    "size_bytes": 78299604,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/kali/current/arm64/default/20261210_17%3A14/rootfs.tar.xz",
+    "sha256": "c396ae9bdd485a6a501497b5e08117509021b8ccbed94ad15aac7bc3296eafc2",
+    "size_bytes": 78294216,
+    "build_date": "20261210"
+  },
+  {
+    "name": "Kali Linux current",
+    "author": "linuxcontainers",
+    "distro": "Kali Linux",
+    "description": "Official LXC container image for Kali Linux current",
+    "architecture": "x86_64",
+    "download_url": "https://images.linuxcontainers.org/images/kali/current/amd64/default/20261210_17%3A14/rootfs.tar.xz",
+    "sha256": "a85b5527ed21dbd29aee2957b30a9e35b8672f2136233d70dfd908e878706b57",
+    "size_bytes": 82485000,
+    "build_date": "20261210"
   },
   {
     "name": "Linux Mint vanessa",
@@ -885,10 +885,10 @@
     "distro": "Linux Mint",
     "description": "Official LXC container image for Linux Mint vanessa",
     "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/mint/vanessa/amd64/default/20261209_08%3A51/rootfs.tar.xz",
-    "sha256": "c6413e012199e47debbe1076884d9a4888ea8720bd645b20c28c97f80bc66a05",
-    "size_bytes": 250433556,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/mint/vanessa/amd64/default/20261210_08%3A51/rootfs.tar.xz",
+    "sha256": "ca38b77601a73188f53a8525279fa662ea5468e0c47e2c6b1cd23a6fc74489ae",
+    "size_bytes": 250137024,
+    "build_date": "20261210"
   },
   {
     "name": "Linux Mint vera",
@@ -896,10 +896,10 @@
     "distro": "Linux Mint",
     "description": "Official LXC container image for Linux Mint vera",
     "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/mint/vera/amd64/default/20261209_08%3A51/rootfs.tar.xz",
-    "sha256": "373322aa94e1b9a5ba202dc0565d99c8919a9f01c9b4bbc27da2e38468b25014",
-    "size_bytes": 250664228,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/mint/vera/amd64/default/20261210_08%3A51/rootfs.tar.xz",
+    "sha256": "5f152abed731ef737ef85e30fb1c3b6e77224f6e791d9dcfecaf41953273dd4a",
+    "size_bytes": 250906564,
+    "build_date": "20261210"
   },
   {
     "name": "Linux Mint victoria",
@@ -907,10 +907,10 @@
     "distro": "Linux Mint",
     "description": "Official LXC container image for Linux Mint victoria",
     "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/mint/victoria/amd64/default/20261209_08%3A59/rootfs.tar.xz",
-    "sha256": "91da8078a24a61490476810558f791ccf9a456f82b22a9980d21c7021121e682",
-    "size_bytes": 250796144,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/mint/victoria/amd64/default/20261210_08%3A51/rootfs.tar.xz",
+    "sha256": "4428c40a1b10becfa2e64afbe3687a4b683f83a704b1ef189d2a5ed844073e83",
+    "size_bytes": 251173072,
+    "build_date": "20261210"
   },
   {
     "name": "Linux Mint virginia",
@@ -918,10 +918,10 @@
     "distro": "Linux Mint",
     "description": "Official LXC container image for Linux Mint virginia",
     "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/mint/virginia/amd64/default/20261209_08%3A51/rootfs.tar.xz",
-    "sha256": "5d4723f9aad01412270d98a2d76606c9bee227cd8c4ff4011774de20b26fc25e",
-    "size_bytes": 250768916,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/mint/virginia/amd64/default/20261210_08%3A58/rootfs.tar.xz",
+    "sha256": "458a91035b6f2dadb72359bdb55f5c317f70a21280593f50cd550e7b8ae43dfa",
+    "size_bytes": 251149508,
+    "build_date": "20261210"
   },
   {
     "name": "Linux Mint wilma",
@@ -929,10 +929,10 @@
     "distro": "Linux Mint",
     "description": "Official LXC container image for Linux Mint wilma",
     "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/mint/wilma/amd64/default/20261209_08%3A51/rootfs.tar.xz",
-    "sha256": "59f9760a69c396b04e36a4a44787d11d31a29cb97762fc9cd5cf16235a78adba",
-    "size_bytes": 138354800,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/mint/wilma/amd64/default/20261210_08%3A51/rootfs.tar.xz",
+    "sha256": "85ea31077e275383921410d95208ec7e33ef2540e865375029d6701d6d105357",
+    "size_bytes": 138224592,
+    "build_date": "20261210"
   },
   {
     "name": "Linux Mint xia",
@@ -940,10 +940,10 @@
     "distro": "Linux Mint",
     "description": "Official LXC container image for Linux Mint xia",
     "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/mint/xia/amd64/default/20261209_09%3A00/rootfs.tar.xz",
-    "sha256": "d58b75d5b1a60d4efa30b11b77eba6d160ae82c6949f2a8975af9d512d040b96",
-    "size_bytes": 138342708,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/mint/xia/amd64/default/20261210_08%3A51/rootfs.tar.xz",
+    "sha256": "f00850b155e6eed1901daea6df248b2e8094b12270f2329fff009072ceaec6c0",
+    "size_bytes": 138230176,
+    "build_date": "20261210"
   },
   {
     "name": "Linux Mint zara",
@@ -951,10 +951,10 @@
     "distro": "Linux Mint",
     "description": "Official LXC container image for Linux Mint zara",
     "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/mint/zara/amd64/default/20261209_08%3A51/rootfs.tar.xz",
-    "sha256": "96e4916d360cb9f25117c019db5a2af8eeb45b9e2155d92cc738666c0403d4d8",
-    "size_bytes": 138362724,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/mint/zara/amd64/default/20261210_08%3A51/rootfs.tar.xz",
+    "sha256": "3e943aa62f1adef2f60c25efd6b4e872e0753c5b407018c25f2518da8877e8d1",
+    "size_bytes": 138243304,
+    "build_date": "20261210"
   },
   {
     "name": "Linux Mint zena",
@@ -962,10 +962,10 @@
     "distro": "Linux Mint",
     "description": "Official LXC container image for Linux Mint zena",
     "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/mint/zena/amd64/default/20261209_08%3A51/rootfs.tar.xz",
-    "sha256": "472adcb5e3bd02e39b8ae74bba6e28c21a940a59e42111bb46582783dfcbe624",
-    "size_bytes": 138326984,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/mint/zena/amd64/default/20261210_08%3A51/rootfs.tar.xz",
+    "sha256": "1f2fbd66c115beeffc690a37e8516c5a6e4e625a5f0cd0ec507c4151a2a33553",
+    "size_bytes": 138242252,
+    "build_date": "20261210"
   },
   {
     "name": "OpenWrt 25.12",
@@ -973,10 +973,10 @@
     "distro": "OpenWrt",
     "description": "Official LXC container image for OpenWrt 25.12",
     "architecture": "aarch64",
-    "download_url": "https://images.linuxcontainers.org/images/openwrt/25.12/arm64/default/20261209_11%3A57/rootfs.tar.xz",
-    "sha256": "b4c64a4048d86b76a13259d299b59b75ec947f7792b6bed15148d876df91c43b",
-    "size_bytes": 4251212,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/openwrt/25.12/arm64/default/20261210_11%3A57/rootfs.tar.xz",
+    "sha256": "3ec9568924458e2cf04729fc667b97641347cca95be54039783c531603b885e0",
+    "size_bytes": 4249772,
+    "build_date": "20261210"
   },
   {
     "name": "OpenWrt 25.12",
@@ -984,21 +984,10 @@
     "distro": "OpenWrt",
     "description": "Official LXC container image for OpenWrt 25.12",
     "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/openwrt/25.12/amd64/default/20261209_11%3A57/rootfs.tar.xz",
-    "sha256": "1e0b52e8ad83eaf029158436935f4a25861ca8ee4aeeaa65d967f78ad3efa5b5",
-    "size_bytes": 5705828,
-    "build_date": "20261209"
-  },
-  {
-    "name": "OpenWrt snapshot",
-    "author": "linuxcontainers",
-    "distro": "OpenWrt",
-    "description": "Official LXC container image for OpenWrt snapshot",
-    "architecture": "aarch64",
-    "download_url": "https://images.linuxcontainers.org/images/openwrt/snapshot/arm64/default/20261209_11%3A57/rootfs.tar.xz",
-    "sha256": "b9d7d124a23ba35c5e759c42b7aeaf28b9d49e4102649aefef406bc54483e736",
-    "size_bytes": 4086304,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/openwrt/25.12/amd64/default/20261210_11%3A57/rootfs.tar.xz",
+    "sha256": "ea72edbce392acf81626bcafdec44c8727b1a179d6f7f880769b641ebe32f62d",
+    "size_bytes": 5704816,
+    "build_date": "20261210"
   },
   {
     "name": "OpenWrt snapshot",
@@ -1006,10 +995,21 @@
     "distro": "OpenWrt",
     "description": "Official LXC container image for OpenWrt snapshot",
     "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/openwrt/snapshot/amd64/default/20261209_11%3A57/rootfs.tar.xz",
-    "sha256": "ebb20fa938e312cbb6ea2d8b11f345c7e8a470f469aa904e1f99c9c453cd21b5",
-    "size_bytes": 6012628,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/openwrt/snapshot/amd64/default/20261210_11%3A57/rootfs.tar.xz",
+    "sha256": "53c87c87ccd7251150bcace5f8092246e33d325488fb5e910d16fe5760f87913",
+    "size_bytes": 6016952,
+    "build_date": "20261210"
+  },
+  {
+    "name": "OpenWrt snapshot",
+    "author": "linuxcontainers",
+    "distro": "OpenWrt",
+    "description": "Official LXC container image for OpenWrt snapshot",
+    "architecture": "aarch64",
+    "download_url": "https://images.linuxcontainers.org/images/openwrt/snapshot/arm64/default/20261210_11%3A57/rootfs.tar.xz",
+    "sha256": "b8ccb2f842e4f6ea5b984b0ea63482b46216021c431ddd6a8dc09aaf05c0a670",
+    "size_bytes": 4084236,
+    "build_date": "20261210"
   },
   {
     "name": "Oracle Linux 10",
@@ -1082,10 +1082,10 @@
     "author": "linuxcontainers",
     "distro": "Rocky Linux",
     "description": "Official LXC container image for Rocky Linux 10",
-    "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/rockylinux/10/amd64/default/20261210_02%3A06/rootfs.tar.xz",
-    "sha256": "fc9b14cdb82c4c8d6bc40592f0cdce7cf7da1994812fadb90626106a9beedf80",
-    "size_bytes": 84628380,
+    "architecture": "aarch64",
+    "download_url": "https://images.linuxcontainers.org/images/rockylinux/10/arm64/default/20261210_02%3A06/rootfs.tar.xz",
+    "sha256": "a3ad1cd550543da98dd786956179ae3be37f39def4bec3208e8f7161453dbdf4",
+    "size_bytes": 80043020,
     "build_date": "20261210"
   },
   {
@@ -1093,10 +1093,10 @@
     "author": "linuxcontainers",
     "distro": "Rocky Linux",
     "description": "Official LXC container image for Rocky Linux 10",
-    "architecture": "aarch64",
-    "download_url": "https://images.linuxcontainers.org/images/rockylinux/10/arm64/default/20261210_02%3A06/rootfs.tar.xz",
-    "sha256": "a3ad1cd550543da98dd786956179ae3be37f39def4bec3208e8f7161453dbdf4",
-    "size_bytes": 80043020,
+    "architecture": "x86_64",
+    "download_url": "https://images.linuxcontainers.org/images/rockylinux/10/amd64/default/20261210_02%3A06/rootfs.tar.xz",
+    "sha256": "fc9b14cdb82c4c8d6bc40592f0cdce7cf7da1994812fadb90626106a9beedf80",
+    "size_bytes": 84628380,
     "build_date": "20261210"
   },
   {
@@ -1126,10 +1126,10 @@
     "author": "linuxcontainers",
     "distro": "Rocky Linux",
     "description": "Official LXC container image for Rocky Linux 9",
-    "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/rockylinux/9/amd64/default/20261210_02%3A06/rootfs.tar.xz",
-    "sha256": "582f52d8925f1e8ddfd617f63debd37d4d71ee454eb788b6ca7e43294b939263",
-    "size_bytes": 107554060,
+    "architecture": "aarch64",
+    "download_url": "https://images.linuxcontainers.org/images/rockylinux/9/arm64/default/20261210_02%3A06/rootfs.tar.xz",
+    "sha256": "3a904e85a21bacdd40d4bd1652dc33a8a25502ac537e6046fc8c5d32bde1fdf3",
+    "size_bytes": 103702512,
     "build_date": "20261210"
   },
   {
@@ -1137,10 +1137,10 @@
     "author": "linuxcontainers",
     "distro": "Rocky Linux",
     "description": "Official LXC container image for Rocky Linux 9",
-    "architecture": "aarch64",
-    "download_url": "https://images.linuxcontainers.org/images/rockylinux/9/arm64/default/20261210_02%3A06/rootfs.tar.xz",
-    "sha256": "3a904e85a21bacdd40d4bd1652dc33a8a25502ac537e6046fc8c5d32bde1fdf3",
-    "size_bytes": 103702512,
+    "architecture": "x86_64",
+    "download_url": "https://images.linuxcontainers.org/images/rockylinux/9/amd64/default/20261210_02%3A06/rootfs.tar.xz",
+    "sha256": "582f52d8925f1e8ddfd617f63debd37d4d71ee454eb788b6ca7e43294b939263",
+    "size_bytes": 107554060,
     "build_date": "20261210"
   },
   {
@@ -1170,22 +1170,22 @@
     "author": "linuxcontainers",
     "distro": "Ubuntu",
     "description": "Official LXC container image for Ubuntu jammy",
-    "architecture": "armhf",
-    "download_url": "https://images.linuxcontainers.org/images/ubuntu/jammy/armhf/default/20261209_08%3A10/rootfs.tar.xz",
-    "sha256": "130365ee24620ce0607d6a723eacc46e1d191337f8c8f0571192329921113e56",
-    "size_bytes": 112618312,
-    "build_date": "20261209"
+    "architecture": "x86_64",
+    "download_url": "https://images.linuxcontainers.org/images/ubuntu/jammy/amd64/default/20261210_07%3A42/rootfs.tar.xz",
+    "sha256": "949d469cfca720d594581364988286da855ea54ac349d45076baa5a688af6076",
+    "size_bytes": 137514008,
+    "build_date": "20261210"
   },
   {
     "name": "Ubuntu jammy",
     "author": "linuxcontainers",
     "distro": "Ubuntu",
     "description": "Official LXC container image for Ubuntu jammy",
-    "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/ubuntu/jammy/amd64/default/20261209_07%3A42/rootfs.tar.xz",
-    "sha256": "f767c25367c59e4462f0cac7057250444915ff442907c7cfdf27de82b4f0db91",
-    "size_bytes": 137340392,
-    "build_date": "20261209"
+    "architecture": "armhf",
+    "download_url": "https://images.linuxcontainers.org/images/ubuntu/jammy/armhf/default/20261210_08%3A10/rootfs.tar.xz",
+    "sha256": "41c78ede03e8a9f5fb1e69a9065b6c0600f39098145e01c7aeacdfe47ec85b53",
+    "size_bytes": 112587180,
+    "build_date": "20261210"
   },
   {
     "name": "Ubuntu jammy",
@@ -1193,10 +1193,10 @@
     "distro": "Ubuntu",
     "description": "Official LXC container image for Ubuntu jammy",
     "architecture": "aarch64",
-    "download_url": "https://images.linuxcontainers.org/images/ubuntu/jammy/arm64/default/20261209_07%3A55/rootfs.tar.xz",
-    "sha256": "7c1662691ae8bee83b77977703bdb69a576a3fc9d27d0a08f671fb59c4173f39",
-    "size_bytes": 132897380,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/ubuntu/jammy/arm64/default/20261210_07%3A42/rootfs.tar.xz",
+    "sha256": "97e212c345e2283397dacb0adb6ab2a29eb48279514bdc50af863421524b01c8",
+    "size_bytes": 132901280,
+    "build_date": "20261210"
   },
   {
     "name": "Ubuntu noble",
@@ -1204,21 +1204,10 @@
     "distro": "Ubuntu",
     "description": "Official LXC container image for Ubuntu noble",
     "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/ubuntu/noble/amd64/default/20261209_07%3A42/rootfs.tar.xz",
-    "sha256": "cd1216f6e6023d1424eb3e7117eee00d67e5dc4d16373a63a895b4a79b210571",
-    "size_bytes": 130977228,
-    "build_date": "20261209"
-  },
-  {
-    "name": "Ubuntu noble",
-    "author": "linuxcontainers",
-    "distro": "Ubuntu",
-    "description": "Official LXC container image for Ubuntu noble",
-    "architecture": "aarch64",
-    "download_url": "https://images.linuxcontainers.org/images/ubuntu/noble/arm64/default/20261209_07%3A42/rootfs.tar.xz",
-    "sha256": "16f715716d6e2aff629d18dcaad4c75be7c1071aa1c3aa4e7107cbefcc50e6cd",
-    "size_bytes": 129277588,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/ubuntu/noble/amd64/default/20261210_07%3A42/rootfs.tar.xz",
+    "sha256": "92362e6392cafad9374fafed060b48cd5a13e8147003da5e12588e1c398f41d7",
+    "size_bytes": 131054420,
+    "build_date": "20261210"
   },
   {
     "name": "Ubuntu noble",
@@ -1226,21 +1215,21 @@
     "distro": "Ubuntu",
     "description": "Official LXC container image for Ubuntu noble",
     "architecture": "armhf",
-    "download_url": "https://images.linuxcontainers.org/images/ubuntu/noble/armhf/default/20261209_08%3A11/rootfs.tar.xz",
-    "sha256": "258e725fcff785072d06c40c4aff5463cce98b77be49b0b21da691d820c13071",
-    "size_bytes": 118156060,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/ubuntu/noble/armhf/default/20261210_07%3A42/rootfs.tar.xz",
+    "sha256": "8f767f7dac0dcc5dd26fa862099f0125c6d10938af6987eaacb74cbadcf070cf",
+    "size_bytes": 118068704,
+    "build_date": "20261210"
   },
   {
-    "name": "Ubuntu resolute",
+    "name": "Ubuntu noble",
     "author": "linuxcontainers",
     "distro": "Ubuntu",
-    "description": "Official LXC container image for Ubuntu resolute",
+    "description": "Official LXC container image for Ubuntu noble",
     "architecture": "aarch64",
-    "download_url": "https://images.linuxcontainers.org/images/ubuntu/resolute/arm64/default/20261209_07%3A53/rootfs.tar.xz",
-    "sha256": "99e3f20412081938c0fc593e110fbb087801188627e531a85450944f036b4ab0",
-    "size_bytes": 125546872,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/ubuntu/noble/arm64/default/20261210_07%3A42/rootfs.tar.xz",
+    "sha256": "e0b68462d592b59f29b09e87ad3a480da8051716eeb2367e2c975e244ff2a879",
+    "size_bytes": 129332376,
+    "build_date": "20261210"
   },
   {
     "name": "Ubuntu resolute",
@@ -1248,10 +1237,21 @@
     "distro": "Ubuntu",
     "description": "Official LXC container image for Ubuntu resolute",
     "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/ubuntu/resolute/amd64/default/20261209_07%3A42/rootfs.tar.xz",
-    "sha256": "75e6c8f86d770f3085651b7097b74053f7887002aeb6de0f98fb0bf391db3410",
-    "size_bytes": 129239096,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/ubuntu/resolute/amd64/default/20261210_07%3A42/rootfs.tar.xz",
+    "sha256": "548633058fabd5f3ae1a1f683d2f9561d41938afb9199a6354e77bd71bec62be",
+    "size_bytes": 129664228,
+    "build_date": "20261210"
+  },
+  {
+    "name": "Ubuntu resolute",
+    "author": "linuxcontainers",
+    "distro": "Ubuntu",
+    "description": "Official LXC container image for Ubuntu resolute",
+    "architecture": "aarch64",
+    "download_url": "https://images.linuxcontainers.org/images/ubuntu/resolute/arm64/default/20261210_07%3A42/rootfs.tar.xz",
+    "sha256": "8d05a19b746cf20e73d30fdff56d027cc0f4cdcaf410c6aecb79e02d3c8ff3aa",
+    "size_bytes": 125698596,
+    "build_date": "20261210"
   },
   {
     "name": "Ubuntu resolute",
@@ -1259,21 +1259,10 @@
     "distro": "Ubuntu",
     "description": "Official LXC container image for Ubuntu resolute",
     "architecture": "armhf",
-    "download_url": "https://images.linuxcontainers.org/images/ubuntu/resolute/armhf/default/20261209_08%3A30/rootfs.tar.xz",
-    "sha256": "55205c7d87d16ad4dc1375e0074324c434bc185a725842fdff005ea7b7ed8342",
-    "size_bytes": 119797048,
-    "build_date": "20261209"
-  },
-  {
-    "name": "Ubuntu stonking",
-    "author": "linuxcontainers",
-    "distro": "Ubuntu",
-    "description": "Official LXC container image for Ubuntu stonking",
-    "architecture": "armhf",
-    "download_url": "https://images.linuxcontainers.org/images/ubuntu/stonking/armhf/default/20261209_07%3A42/rootfs.tar.xz",
-    "sha256": "11fb96689f747e258cc7f91da991733fa0cc8884b47a37370314202c918882ab",
-    "size_bytes": 116669180,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/ubuntu/resolute/armhf/default/20261210_08%3A24/rootfs.tar.xz",
+    "sha256": "3690cd7aed75638bf86deaefa8e68e2acaba5cd049abedc87f66de8fd6a31307",
+    "size_bytes": 119901088,
+    "build_date": "20261210"
   },
   {
     "name": "Ubuntu stonking",
@@ -1281,10 +1270,21 @@
     "distro": "Ubuntu",
     "description": "Official LXC container image for Ubuntu stonking",
     "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/ubuntu/stonking/amd64/default/20261209_07%3A42/rootfs.tar.xz",
-    "sha256": "a9e2d08375292f239679c3fde7d3ad63c2e151891574413ea56d2b8a7439d53d",
-    "size_bytes": 124664708,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/ubuntu/stonking/amd64/default/20261210_07%3A42/rootfs.tar.xz",
+    "sha256": "dcefe24e20ff6b7937d58df2c8f6b68683e66ec023cc2a6e736dee94fedca171",
+    "size_bytes": 124687280,
+    "build_date": "20261210"
+  },
+  {
+    "name": "Ubuntu stonking",
+    "author": "linuxcontainers",
+    "distro": "Ubuntu",
+    "description": "Official LXC container image for Ubuntu stonking",
+    "architecture": "armhf",
+    "download_url": "https://images.linuxcontainers.org/images/ubuntu/stonking/armhf/default/20261210_09%3A42/rootfs.tar.xz",
+    "sha256": "fb9fe484e2f6bf7a564218d0f5544eb6b0d0aeb68a58589e9450fe923d2af065",
+    "size_bytes": 116547712,
+    "build_date": "20261210"
   },
   {
     "name": "Ubuntu stonking",
@@ -1292,21 +1292,10 @@
     "distro": "Ubuntu",
     "description": "Official LXC container image for Ubuntu stonking",
     "architecture": "aarch64",
-    "download_url": "https://images.linuxcontainers.org/images/ubuntu/stonking/arm64/default/20261209_07%3A42/rootfs.tar.xz",
-    "sha256": "8584250783f20c3d8fa710887176cd9231980ab6a423a5d55725daa808b799f6",
-    "size_bytes": 119581040,
-    "build_date": "20261209"
-  },
-  {
-    "name": "Void Linux current",
-    "author": "linuxcontainers",
-    "distro": "Void Linux",
-    "description": "Official LXC container image for Void Linux current",
-    "architecture": "aarch64",
-    "download_url": "https://images.linuxcontainers.org/images/voidlinux/current/arm64/default/20261209_17%3A10/rootfs.tar.xz",
-    "sha256": "e85dcb05461ce5605d2dfc67023ef2903061d028207c4cdc063e1bcaf739fc41",
-    "size_bytes": 128561232,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/ubuntu/stonking/arm64/default/20261210_07%3A50/rootfs.tar.xz",
+    "sha256": "873400a5d615f7df8d1ffa10250c8528f78ceab6104bed6e326f64f445cd5b04",
+    "size_bytes": 119509672,
+    "build_date": "20261210"
   },
   {
     "name": "Void Linux current",
@@ -1314,10 +1303,32 @@
     "distro": "Void Linux",
     "description": "Official LXC container image for Void Linux current",
     "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/voidlinux/current/amd64/default/20261209_17%3A10/rootfs.tar.xz",
-    "sha256": "ceb2d72810a780a2f54d87ede3b5ec15f59959504ed2639568bb7e1de6c0a16e",
-    "size_bytes": 132350216,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/voidlinux/current/amd64/default/20261210_17%3A10/rootfs.tar.xz",
+    "sha256": "35a8b36a6e343aad64399076e9b4a3302a8776c30e6a83669d72ba65564f4ea7",
+    "size_bytes": 132367648,
+    "build_date": "20261210"
+  },
+  {
+    "name": "Void Linux current",
+    "author": "linuxcontainers",
+    "distro": "Void Linux",
+    "description": "Official LXC container image for Void Linux current",
+    "architecture": "aarch64",
+    "download_url": "https://images.linuxcontainers.org/images/voidlinux/current/arm64/default/20261210_17%3A10/rootfs.tar.xz",
+    "sha256": "86ac1a5028a361159c8614ffe918a2a8dbb9071a897847607fa02acc8d7394ad",
+    "size_bytes": 128546308,
+    "build_date": "20261210"
+  },
+  {
+    "name": "Void Linux current (musl)",
+    "author": "linuxcontainers",
+    "distro": "Void Linux",
+    "description": "Official LXC container image for Void Linux current (musl)",
+    "architecture": "aarch64",
+    "download_url": "https://images.linuxcontainers.org/images/voidlinux/current/arm64/musl/20261210_17%3A10/rootfs.tar.xz",
+    "sha256": "9b84d3e938ef85c405837089b681edef15bb28236569e2599f0753466ee0e69f",
+    "size_bytes": 105122504,
+    "build_date": "20261210"
   },
   {
     "name": "Void Linux current (musl)",
@@ -1325,21 +1336,10 @@
     "distro": "Void Linux",
     "description": "Official LXC container image for Void Linux current (musl)",
     "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/voidlinux/current/amd64/musl/20261209_17%3A10/rootfs.tar.xz",
-    "sha256": "858de57f1866dd988442d9e40a5fcbe5b320756a2a757a39b08c138f12320253",
-    "size_bytes": 106922360,
-    "build_date": "20261209"
-  },
-  {
-    "name": "Void Linux current (musl)",
-    "author": "linuxcontainers",
-    "distro": "Void Linux",
-    "description": "Official LXC container image for Void Linux current (musl)",
-    "architecture": "aarch64",
-    "download_url": "https://images.linuxcontainers.org/images/voidlinux/current/arm64/musl/20261209_17%3A10/rootfs.tar.xz",
-    "sha256": "7b95f41317f23f89c84fd57e1d7c4a3ca61d25e776c0b203ec0093a7afaa727c",
-    "size_bytes": 105139144,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/voidlinux/current/amd64/musl/20261210_17%3A10/rootfs.tar.xz",
+    "sha256": "635e7f4638002874c3b7dd9e9ede71315e191c9bed2ebf9cd98759937c54a083",
+    "size_bytes": 106917144,
+    "build_date": "20261210"
   },
   {
     "name": "openEuler 24.03",
@@ -1347,10 +1347,10 @@
     "distro": "openEuler",
     "description": "Official LXC container image for openEuler 24.03",
     "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/openeuler/24.03/amd64/default/20261209_15%3A48/rootfs.tar.xz",
-    "sha256": "eca858978a645b3e6a5fbc1b34bef6eecbebe15e01934f3f280fafb37c0c9e72",
-    "size_bytes": 128320376,
-    "build_date": "20261209"
+    "download_url": "https://images.linuxcontainers.org/images/openeuler/24.03/amd64/default/20261210_15%3A48/rootfs.tar.xz",
+    "sha256": "257dc7f27f02dd8c1fc2678c234bd57aec9fb229ef87b4741fc59c3563fb30ac",
+    "size_bytes": 128307736,
+    "build_date": "20261210"
   },
   {
     "name": "openEuler 24.03",
@@ -1358,21 +1358,10 @@
     "distro": "openEuler",
     "description": "Official LXC container image for openEuler 24.03",
     "architecture": "aarch64",
-    "download_url": "https://images.linuxcontainers.org/images/openeuler/24.03/arm64/default/20261209_15%3A48/rootfs.tar.xz",
-    "sha256": "f908a45aba425bdc7df999c78a4ebdb6bccc86d98f8a37b28d17b280d2aa539c",
-    "size_bytes": 122158992,
-    "build_date": "20261209"
-  },
-  {
-    "name": "openSUSE 16.0",
-    "author": "linuxcontainers",
-    "distro": "openSUSE",
-    "description": "Official LXC container image for openSUSE 16.0",
-    "architecture": "aarch64",
-    "download_url": "https://images.linuxcontainers.org/images/opensuse/16.0/arm64/default/20261202_05%3A30/rootfs.tar.xz",
-    "sha256": "4163b8e96456a482f9e375e0cba7ed932ad9d03d9be5339567cd514d676b7149",
-    "size_bytes": 39072472,
-    "build_date": "20261202"
+    "download_url": "https://images.linuxcontainers.org/images/openeuler/24.03/arm64/default/20261210_15%3A48/rootfs.tar.xz",
+    "sha256": "1bea9beb2bbd8c89a6b080f7f77a7c21e9da3b90b48feaf34786b5942bbf00ba",
+    "size_bytes": 122156788,
+    "build_date": "20261210"
   },
   {
     "name": "openSUSE 16.0",
@@ -1383,6 +1372,17 @@
     "download_url": "https://images.linuxcontainers.org/images/opensuse/16.0/amd64/default/20261202_05%3A30/rootfs.tar.xz",
     "sha256": "28bd30e7fa6a3442133e7e486b5c6518584a445ffa99d82f54f829c1fd1355b0",
     "size_bytes": 44423224,
+    "build_date": "20261202"
+  },
+  {
+    "name": "openSUSE 16.0",
+    "author": "linuxcontainers",
+    "distro": "openSUSE",
+    "description": "Official LXC container image for openSUSE 16.0",
+    "architecture": "aarch64",
+    "download_url": "https://images.linuxcontainers.org/images/opensuse/16.0/arm64/default/20261202_05%3A30/rootfs.tar.xz",
+    "sha256": "4163b8e96456a482f9e375e0cba7ed932ad9d03d9be5339567cd514d676b7149",
+    "size_bytes": 39072472,
     "build_date": "20261202"
   },
   {
@@ -1412,10 +1412,10 @@
     "author": "linuxcontainers",
     "distro": "openSUSE",
     "description": "Official LXC container image for openSUSE tumbleweed",
-    "architecture": "x86_64",
-    "download_url": "https://images.linuxcontainers.org/images/opensuse/tumbleweed/amd64/default/20261202_05%3A30/rootfs.tar.xz",
-    "sha256": "1c473fda7f7b45eaeddf5068fce05758a98d602e70a3792b4c3f4721fc694c54",
-    "size_bytes": 48044796,
+    "architecture": "aarch64",
+    "download_url": "https://images.linuxcontainers.org/images/opensuse/tumbleweed/arm64/default/20261202_05%3A30/rootfs.tar.xz",
+    "sha256": "9ca8aa67a601cf181eeb89a72a56586251cb80920880c1d29cd278f8e35e1022",
+    "size_bytes": 43412752,
     "build_date": "20261202"
   },
   {
@@ -1423,10 +1423,10 @@
     "author": "linuxcontainers",
     "distro": "openSUSE",
     "description": "Official LXC container image for openSUSE tumbleweed",
-    "architecture": "aarch64",
-    "download_url": "https://images.linuxcontainers.org/images/opensuse/tumbleweed/arm64/default/20261202_05%3A30/rootfs.tar.xz",
-    "sha256": "9ca8aa67a601cf181eeb89a72a56586251cb80920880c1d29cd278f8e35e1022",
-    "size_bytes": 43412752,
+    "architecture": "x86_64",
+    "download_url": "https://images.linuxcontainers.org/images/opensuse/tumbleweed/amd64/default/20261202_05%3A30/rootfs.tar.xz",
+    "sha256": "1c473fda7f7b45eaeddf5068fce05758a98d602e70a3792b4c3f4721fc694c54",
+    "size_bytes": 48044796,
     "build_date": "20261202"
   }
 ]
